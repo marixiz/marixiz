@@ -2,6 +2,8 @@
 
 ᝰ.ᐟSOBRE MIM
 
+👤: Maria Izabel 
+
 🎓 Curso: Técnico em Informática
 
 🏫 Instituição: Instituto Federal Catarinense
@@ -10,4 +12,4 @@
 
 🎧 Gosto de música e crochê 
 
-👩‍🎓 Objetivo Pessoal: Ser professora
+👩‍🎓 Quero ser professora 
