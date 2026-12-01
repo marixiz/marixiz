@@ -6,7 +6,7 @@
 
 🏫 Instituição: Instituto Federal Catarinense
 
-🏫 O que eu mais gosto no curso: a hora de ir embora 
+🏫 O que eu mais gosto no curso: dos meus amigos
 
 🎧 Gosto de música e crochê 
 
