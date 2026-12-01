@@ -10,3 +10,4 @@
 
 🎧 Gosto de música e crochê 
 
+👩‍🎓 Objetivo Pessoal: Ser professora
